@@ -1,4 +1,28 @@
 Welcome to the MovieTheatre wiki!
+
+# MovieTheatre
+## _Ejercicio de implementación sobre TypeScript_
+
+**Contexto**
+
+Se requiere desarrollar una aplicación que permita consultar información sobre series de televisión.
+
+El elemento principal de la aplicación es una serie de la cual se requiere una imagen representativa, el nombre y un conjunto de categorías a la que pertenece (acción, drama, romance).
+
+Una serie tiene una lista con los nombres de los directores y de los actores. Tanto de los actores como de los directores se requiere conocer su nombre, fotografía, descripción y el listado de series que ha dirigido o en las que ha actuado.
+
+Cada serie tiene un conjunto de episodios. De cada episodio se requiere su nombre, un resumen y su duración.
+
+Las series son emitidas en diferentes plataformas. De la plataforma se requiere el nombre, el sitio web y el listado de planes y precios que ofrece.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/miguelanruiz/MovieTheatre/master/UML.png" alt="Diagrama construido"/>
+</p>
+
+**Entregables**
+
+Habrá tres entregas del proyecto así:
+
 - Implementar los siguientes métodos
 
 1. Mostrar el listado de todas las series
@@ -15,3 +39,19 @@ Welcome to the MovieTheatre wiki!
 12. Agregar una categoría a una serie
 13. Agregar un actor a una serie
 14. Agregar un director a una serie
+
+> Note: `RUN WITH NODE` is required node 18+.
+
+```sh
+cd MovieTheatre
+npm i
+tsc -w && node ./js/main.js
+```
+
+> Note: `RUN WITH BROWSER` is required lite-server.
+
+```sh
+cd MovieTheatre
+npm i
+npm run start
+```
