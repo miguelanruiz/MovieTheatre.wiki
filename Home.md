@@ -55,3 +55,16 @@ cd MovieTheatre
 npm i
 npm run start
 ```
+
+**Glosario**
+
+| Clase | Descripción |
+| ------ | ------ |
+| Persona | Clase abstracta que sirve de interfaz para la creación de Director y Actor por ser comunes. |
+| Actor | Persona que desempeña el personaje y tiene una agregación débil a la Serie si esta se encuentra en construcción. |
+| Director | Persona que dirige la serie y la compone. |
+| Serie | Contenido multimedia que posee los episodios y categorías existan o no, |
+| Episodio | Estructura informacional que posee el detalle más granular de una serie. |
+| Categoría | Descripción parcial de una serie. |
+| Plataforma | Estructura que se compone de múltiples series y planes comerciales para la venta. |
+| Plan | Unidad mínima comercial de una plataforma para definir el acceso y contenido de un usuario final. |
